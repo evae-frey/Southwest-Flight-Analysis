@@ -1,1 +1,1 @@
-Individual team member notebooks will be stored here.
+The python notebook will be stored here.
